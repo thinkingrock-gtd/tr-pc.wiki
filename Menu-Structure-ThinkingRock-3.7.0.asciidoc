@@ -1,11 +1,26 @@
-# Main Menu Bar - with nested entries
+= Main Menu Bar - with nested entries
 :toc:
+:sectnums:
+:imagesdir: ./Menu-Structure-ThinkingRock-3.7.0/
+:icons: font
+:source-highlighter: rouge
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 
 
-## Menu File
+image::01_menu_bar.png[Menu Bar]
+
+== Menu File
+
+image::02_file_export.png[Menu File]
 
 * New
-* Open
+* Open (CTRL)
 * Open Recent
 ** ...
 ** Clear Recent Files
@@ -33,7 +48,9 @@
 * Exit
 
 
-## Menu Edit
+== Menu Edit
+
+image::03_edit.png[Menu Edit]
 
 * Cut
 * Copy
@@ -41,7 +58,9 @@
 * Delete
 * Find
 
-## Menu View
+== Menu View
+
+image::04_view_toolbars.png[Menu View]
 
 * IDE Log
 * Toolbars
@@ -60,7 +79,9 @@
 ** Customize
 
 
-## Menu Setup
+== Menu Setup
+
+image::05_setup.png[Menu Setup]
 
 * Delegates
 * Contexts
@@ -71,7 +92,9 @@
 * Goal Levels
 
 
-## Menu Collect
+== Menu Collect
+
+image::06_collect.png[Menu Collect]
 
 * Collect Thoughts
 * Add thoughts
@@ -79,14 +102,18 @@
 * Delete thought (Delete)
 
 
-## Menu Process
+== Menu Process
 
-* Proecss Thoughts
+image::07_process.png[Menu Process]
+
+* Process Thoughts
 * Process
 * Add action
 
 
-## Menu Review
+== Menu Review
+
+image::08_review.png[Menu Review]
 
 * Day
 * Week
@@ -99,7 +126,9 @@
 * Goals
 
 
-## Menu Reports
+== Menu Reports
+
+image::09_reports.png[Menu Reports]
 
 * Actions: Do ASAP
 * Actions: Delegated
@@ -115,13 +144,17 @@
 * Weekly Review
 
 
-## Menu Tools
+== Menu Tools
+
+image::10_tools.png[Menu Tools]
 
 * Plugins
 * Reset Windows
 * Options
 
-### Plugins Dialog
+=== Plugins Dialog
+
+image::10a_plugins_dialog.png[Plugins Dialog]
 
 * Updates
 * Available Plugins
@@ -129,15 +162,27 @@
 * Installed
 * Settings
 
-### Options Dialog
+=== Options Dialog
 
 * General
++
+image::10b_options_general.png[Options Dialog -- General Tab]
+
 * Keymap
-* Appearence
++
+image::10b_options_keymap.png[Options Dialog -- Keymap Tab]
+
+* Appearance
++
+image::10b_options_appearance.png[Options Dialog -- Appearance Tab]
+
 ** Document Tabs
 ** Windows
 ** Look and Feel
 * Miscellaneous
++
+image::10b_options_misc.png[Options Dialog -- Miscellaneous Tab]
+
 ** Actions
 ** Action Screens
 ** Android Sync
@@ -156,9 +201,13 @@
 ** Projects
 ** Recurrence
 * Actions Screens
++
+image::10b_options_actionscreens.png[Options Dialog -- Actions Screens Tab]
 
 
-## Menu Help
+== Menu Help
+
+image::11_help.png[Help Menu]
 
 * Contextual Help
 * Overview
