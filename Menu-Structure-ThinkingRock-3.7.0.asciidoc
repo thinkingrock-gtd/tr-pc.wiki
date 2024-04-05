@@ -202,7 +202,7 @@ image::10b_options_misc.png[Options Dialog -- Miscellaneous Tab]
 ** Recurrence
 * Actions Screens
 +
-image::10b_options_actionscreens.png[Options Dialog -- Actions Screens Tab]
+image::10b_options_actiondialogs.png[Options Dialog -- Actions Screens Tab]
 
 
 == Menu Help
