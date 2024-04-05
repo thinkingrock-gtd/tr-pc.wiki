@@ -180,7 +180,7 @@
 ** Convert to Project
 ** Reprocess
 ** Set Done
-** 
+** (F5)
 ** Show/Hide Done
 ** Change Topic
 * Check for Updates
