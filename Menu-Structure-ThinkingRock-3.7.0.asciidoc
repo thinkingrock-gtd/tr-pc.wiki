@@ -1,0 +1,187 @@
+# Main Menu Bar - with nested entries
+:toc:
+
+
+## Menu File
+
+* New
+* Open
+* Open Recent
+** ...
+** Clear Recent Files
+* Save
+* Save As
+* Backup
+* Import
+** Thoughts
+** Project Template
+* Export
+** Actions (Text) 
+** Actions (XML)
+** Export CSV Files
+** Reference Items (Text)
+** Reference Items (XML)
+** Someday/Maybe Items (Text)
+** Someday/Maybe Items (XML)
+* Report
+** Project Details (all)
+** Project Details (current)
+** Project Outline (all)
+** Project Outline (current)
+* Archive
+* Sync with iPhone
+* Exit
+
+
+## Menu Edit
+
+* Cut
+* Copy
+* Paste
+* Delete
+* Find
+
+## Menu View
+
+* IDE Log
+* Toolbars
+** File
+** Clipboard
+** TR Review
+** Undo/Redo
+** Performance
+** TR
+** TR Setup
+** TR Goals
+** TR iPhone
+** TR Help
+** Small Toolbar Icons
+** Reset Toolbars
+** Customize
+
+
+## Menu Setup
+
+* Delegates
+* Contexts
+* Time Values
+* Energy Values
+* Priority Values
+* Topics
+* Goal Levels
+
+
+## Menu Collect
+
+* Collect Thoughts
+* Add thoughts
+* Edit thought (Enter)
+* Delete thought (Delete)
+
+
+## Menu Process
+
+* Proecss Thoughts
+* Process
+* Add action
+
+
+## Menu Review
+
+* Day
+* Week
+* Month
+* Year
+* Projects
+* Actions
+* Someday/Maybe Items
+* Reference Items
+* Goals
+
+
+## Menu Reports
+
+* Actions: Do ASAP
+* Actions: Delegated
+* Actions: Scheduled
+* Actions: Done
+* PocketMod (1)
+* PocketMod (2)
+* Project Outline
+* Single Actions
+* Future Projects
+* Reference
+* Someday/Maybe
+* Weekly Review
+
+
+## Menu Tools
+
+* Plugins
+* Reset Windows
+* Options
+
+### Plugins Dialog
+
+* Updates
+* Available Plugins
+* Downloaded
+* Installed
+* Settings
+
+### Options Dialog
+
+* General
+* Keymap
+* Appearence
+** Document Tabs
+** Windows
+** Look and Feel
+* Miscellaneous
+** Actions
+** Action Screens
+** Android Sync
+** Application
+** Calendar
+** Calendar Sync
+** Data
+** Dates
+** Email
+** Email SMTP
+** Exports/Reports
+** GUI
+** Import Thoughts
+** iPhone Sync
+** Output
+** Projects
+** Recurrence
+* Actions Screens
+
+
+## Menu Help
+
+* Contextual Help
+* Overview
+* ThinkingRock Online
+* Help Contents
+* Shortcuts
+** Add Action
+** Add Project
+** Change Level
+** Collapse
+** Change Context
+** Copy
+** Cut
+** Delete
+** Expand
+** Move Down
+** Move Up
+** Paste
+** Convert to Project
+** Reprocess
+** Set Done
+** 
+** Show/Hide Done
+** Change Topic
+* Check for Updates
+* About
